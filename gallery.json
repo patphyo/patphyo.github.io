@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Chocolate collection",
+    "file": "prints/chocolate-collection.webp",
+    "type": "Chocolate"
+  },
+  {
+    "name": "Donut collection",
+    "file": "prints/donut-collection.webp",
+    "type": "Donut"
+  },
+  {
+    "name": "Sushi Bar",
+    "file": "prints/sushi-bar.webp",
+    "type": "Sushi"
+  },
+  {
+    "name": "Four chocolates",
+    "file": "prints/four-chocolates.webp",
+    "type": "Chocolate"
+  },
+  {
+    "name": "Mini donut box",
+    "file": "prints/mini-donut-box.webp",
+    "type": "Donut"
+  },
+  {
+    "name": "Sushi Bar up close",
+    "file": "prints/sushi-bar-up-close.webp",
+    "type": "Sushi"
+  },
+  {
+    "name": "Round chocolates",
+    "file": "prints/round-chocolates.webp",
+    "type": "Chocolate"
+  },
+  {
+    "name": "Chocolate duo",
+    "file": "prints/chocolate-duo.webp",
+    "type": "Chocolate"
+  }
+]

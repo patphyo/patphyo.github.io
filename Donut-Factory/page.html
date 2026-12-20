@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Donut Factory | 3D clicker boxes</title>
+<style>/*STYLE*/</style></head>
+<body>
+<header><div class="brand"><span class="logo"><i data-lucide="donut"></i></span>Donut Factory</div><span class="tag">3D clicker box designer</span>
+<button id="help" aria-label="Print guide"><i data-lucide="book-open"></i><span>Print guide</span></button>
+<button class="primary" id="download" disabled><i data-lucide="download"></i> Download <span>STLs</span></button></header>
+<main>
+<aside>
+<div class="head"><h1>Design your box</h1><button id="reset" title="Reset design"><i data-lucide="rotate-ccw"></i> Reset</button></div>
+<div class="modes" id="editors"><button id="editBox">Box &amp; lid</button><button id="editCandy">Donuts</button></div>
+<div id="candyPane" hidden>
+<section><div class="row"><label for="slot">Donut slot</label><select id="slot"></select></div>
+<div id="grid"></div>
+<small>Select a numbered slot to change that donut.</small></section>
+<section>
+<h2>Build your donut</h2><div class="row"><label for="flavour">Recipe</label><select id="flavour"></select></div>
+<div class="row"><label for="baseShape">Base shape</label><select id="baseShape"></select></div>
+<div class="row"><label for="topping">Topping</label><select id="topping"></select></div>
+<div id="candyUpload"><label class="upload" for="candyFile"><span id="candyName">Choose topping SVG</span></label><input type="file" id="candyFile" hidden accept=".svg,image/svg+xml"></div>
+<div class="row" id="repeatRow"><label for="repeat">SVG repeats</label><select id="repeat"></select></div><div id="topSize"><div class="row"><label for="extent">Topping size</label><output id="extentLabel"></output></div><input id="extent" type="range" min="35" max="100"></div>
+<div class="angle" id="capTurnRow" hidden><div class="row"><label for="capTurn">Rotation</label><output id="capTurnValue"></output></div><div class="turn"><button aria-label="Rotate anticlockwise 90 degrees" id="capTurnLeft">−90°</button><input id="capTurn" type="range" min="0" max="359" step="1"><button aria-label="Rotate clockwise 90 degrees" id="capTurnRight">+90°</button><button id="capTurnZero">0°</button></div></div><small id="swap">Change filament above 8 mm for glaze and 10.8 mm for toppings.</small>
+<div class="colours"><label><input type="color" id="dough">Dough</label><label><input type="color" id="cocoa">Glaze</label><label><input type="color" id="icing">Topping</label></div>
+<label id="rainrow" hidden><input type="checkbox" id="rain"> Rainbow sprinkles in preview</label><button id="applyAll" class="option">Copy to all slots</button></section>
+<section><button id="downloadCandy" class="primary">Download donut STL</button><small>Includes the MX fitting. Preview colours are for reference.</small></section>
+</div><div id="boxPane">
+<section><h2>Box shape</h2><div id="shapes" class="shapes"></div>
+<div class="row"><label for="count">Donut slots</label><div class="step"><button id="minus" aria-label="Remove slot">−</button><input id="count" type="number" min="1" max="24" value="6"><button id="plus" aria-label="Add slot">+</button></div></div>
+<div class="row" id="columnRow"><label for="cols">Columns</label><select id="cols"></select></div></section>
+<section><h2>Lid style</h2><div class="modes" id="lidStyle"><button id="solid">Solid lid</button><button id="windowed">Window lid</button></div><small id="windowNote" hidden>Open frame with an inner glue border for flexible film.</small><div id="patterns" class="modes"></div>
+<div id="uploadPane" hidden>
+<div class="layerBar"><label for="upload" tabindex="0" role="button">+ SVGs</label><input id="upload" type="file" multiple accept=".svg,image/svg+xml" hidden><button id="addText">+ Text</button></div>
+<div id="layerList"></div>
+<div id="resize" hidden>
+<div id="words"><label for="phrase">Text</label><input id="phrase" type="text" placeholder="Type your message">
+<div class="row"><label for="typeface">Font</label><select id="typeface"></select></div>
+<label class="fontImport" for="localFont" tabindex="0" role="button">+ Load your own font</label><input id="localFont" type="file" accept=".ttf,.otf,.woff,.woff2" hidden></div>
+<div class="row"><label for="scale">Size</label><output id="percent"></output></div><input type="range" id="scale" min="3" max="100">
+<div class="angle" id="lidTurnRow" hidden><div class="row"><label for="lidTurn">Rotation</label><output id="lidTurnValue"></output></div><div class="turn"><button aria-label="Rotate anticlockwise 90 degrees" id="lidTurnLeft">−90°</button><input id="lidTurn" type="range" min="0" max="359" step="1"><button aria-label="Rotate clockwise 90 degrees" id="lidTurnRight">+90°</button><button id="lidTurnZero">0°</button></div></div>
+<div class="row"><label for="posX">Horizontal</label><output id="xLabel"></output></div><input id="posX" type="range" min="-100" max="100">
+<div class="row"><label for="posY">Vertical</label><output id="yLabel"></output></div><input id="posY" type="range" min="-100" max="100">
+<div class="layerBar"><button id="centre">Centre</button><button id="copyLayer">Duplicate</button><button id="deleteLayer">Remove</button></div>
+<small>Overlapping shapes merge. Check fine lettering in your slicer.</small>
+</div></div>
+
+<p id="depth">Recessed outlines · 0.05 mm deep</p></section>
+<section class="palette"><h2>Preview colours</h2><div class="colours"><label><input type="color" id="boxColour" value="#b62e50">Box</label><label><input type="color" id="lidColour" value="#ffd4d9">Lid</label><label><input type="color" id="artColour" value="#c32146">Pattern</label></div></section>
+</div></aside>
+<article>
+<div class="top"><div class="modes" id="views"></div><button id="fit" title="Reset view" aria-label="Reset view"><i data-lucide="scan"></i></button></div>
+<div id="stage"><canvas id="model" aria-label="3D box preview"></canvas></div>
+<div class="tools"><button id="showCaps"><i data-lucide="eye"></i> Donuts</button><div class="zoom"><button id="zoomOut" aria-label="Zoom out">−</button><button id="zoomIn" aria-label="Zoom in">+</button></div></div>
+<div id="message" role="status"></div>
+<div class="foot"><div><strong id="measure">Building model…</strong><small id="dimensions"></small></div><span class="hint"><i data-lucide="move-3d"></i>Drag to rotate · Scroll to zoom</span></div>
+</article></main>
+<dialog id="modal"><button class="close" aria-label="Close"><i data-lucide="x"></i></button><div id="body"></div></dialog>
+<script>/*CODE*/</script></body></html>

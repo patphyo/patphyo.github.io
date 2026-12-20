@@ -1,0 +1,33 @@
+.actions,#filters,.controls{display:flex;align-items:center;gap:16px}.actions{margin-top:28px;flex-wrap:wrap}.actions .cta{margin:0}#resetSpin:hover{color:var(--pink)}
+#sushi .art{cursor:grab;touch-action:none}#sushi .art:active{cursor:grabbing}#sushi .art button{pointer-events:none}#sushi small{display:block;margin-top:20px}#resetSpin{text-decoration:underline;font-size:14px}#prints{margin-bottom:60px}#filters{justify-content:center;gap:8px;margin:22px 0;flex-wrap:wrap}#filters button{border:1px solid #e7c9bf;padding:7px 18px;border-radius:25px;font-size:15px;font-weight:bold}#filters [aria-pressed=true]{background:#512e2b;color:white;border-color:#512e2b}#gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}#gallery button{overflow:hidden;border-radius:19px;background:#ffe6dc;aspect-ratio:1}#gallery img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .25s}#gallery button:hover img{transform:scale(1.045)}
+dialog{padding:0;border:0;border-radius:22px;overflow:hidden;background:#fffaf3;color:#492a28}dialog::backdrop{background:#2e1719c9;backdrop-filter:blur(6px)}body:has(dialog[open]){overflow:hidden}.close{position:absolute;top:12px;right:12px;background:#fffaf3;border-radius:50%;width:38px;height:38px;font:28px/1 Nunito;z-index:3}#photo img{max-width:93vw;max-height:76dvh;display:block;object-fit:contain}.controls{justify-content:space-between;padding:12px 18px;font-size:15px}.controls button{font-weight:bold;padding:6px 9px;border-radius:14px;background:#ffe1e3}
+@media(max-width:1080px){nav{gap:17px;left:55%}.actions{gap:13px}.actions .cta{font-size:15px;padding:13px 17px}}
+@media(max-width:900px) and (min-width:761px){nav{gap:12px;left:55%}nav a{font-size:14px}.git{padding:6px}.brand{font-size:21px}}
+@media(max-width:760px){nav.open{left:50%;gap:8px}nav a{font-size:14px}.actions{margin-top:18px;justify-content:center;gap:15px}.actions .cta{gap:6px;padding:12px 15px}#gallery{grid-template-columns:repeat(2,1fr);gap:10px}#filters button{font-size:13px;padding:6px 11px}#prints h2{text-align:center;font-size:32px;gap:5px}.controls{gap:5px;padding:9px;font-size:13px}}
+
+.project{border-radius:29px;display:flex;flex-direction:column;overflow:hidden;transition:transform .25s}
+.project:hover{transform:translateY(-5px)}.project .card{display:block;flex:1;padding-bottom:19px}.project .card:hover{transform:none}
+.listing{font-size:15px;font-weight:bold;color:#542633;text-decoration:underline;text-underline-offset:4px;display:inline-block}
+.project .listing{align-self:flex-start;margin:0 26px 24px}.listing:hover,footer span a:hover{color:#912142}
+footer span a{text-decoration:underline;text-underline-offset:3px}
+@media(max-width:960px){.project .listing{margin-left:15px}}
+@media(max-width:760px){.project .listing{margin-left:23px}.git{font-size:13px;padding:6px 10px}.brand{font-size:21px}#sushi .actions{justify-content:center}#sushi .cta{margin:0}}
+@media(max-width:370px){.brand{font-size:18px}.brand svg{width:30px}.git{font-size:12px;padding:6px}}
+
+#factories .grid{grid-template-columns:1fr;gap:25px}
+#factories .project{display:grid;grid-template-columns:32% 68%;align-items:center;padding:24px 32px 18px 46px;transform:none}
+.project .info{padding:12px 10px 20px 0}
+.project h3{font-size:clamp(30px,3vw,41px);line-height:1.1}
+.project p{margin:14px 0 22px;max-width:310px;font-size:17px}
+.project .card.cta{display:flex;margin:0;padding:13px 21px;gap:13px;border-radius:32px;font-size:16px}
+.project .listing{margin:20px 0 0}
+.holder{min-width:0;width:100%}
+.showcase .art{height:clamp(260px,29vw,370px);touch-action:none;cursor:grab}
+.showcase .art:active{cursor:grabbing}
+.viewTools{display:flex;align-items:center;justify-content:center;gap:13px;color:#653735;font-size:14px;padding:8px 0}
+.viewTools button{font-weight:bold;border:1px solid #60332238;background:#ffffff85;padding:6px 13px;border-radius:25px}
+.viewTools button:hover{background:white}
+.bigDisplay{width:min(95vw,1440px);max-height:95dvh;padding:16px}
+.bigDisplay .art{height:min(78dvh,950px)}
+@media(max-width:900px){#factories .project{padding:18px 20px;grid-template-columns:35% 65%}.project p{font-size:16px}}
+@media(max-width:760px){#factories .project{display:flex;flex-direction:column-reverse;padding:12px 12px 23px}.project .info{padding:12px 6px 0;text-align:center}.project .card.cta{margin:auto}.project p{margin:11px auto 16px}.showcase .art{height:52vw;max-height:260px}.mint .art{height:76vw;max-height:360px}.bigDisplay .art{height:70dvh;max-height:none}.viewTools{font-size:13px;gap:7px}.viewTools button{padding:5px 9px}.bigDisplay{padding:8px}.project .listing{margin:16px 0 0}}

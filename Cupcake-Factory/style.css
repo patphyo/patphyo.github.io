@@ -1,0 +1,186 @@
+:root {
+  color-scheme: only light;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  --ink: #402b2d;
+  --berry: #a62a52;
+  --line: #e8dfda;
+  --muted: #624f51;
+  color: var(--ink);
+  background: #fffcf8;
+  font:
+    14px/1.4 "Segoe UI",
+    Arial,
+    sans-serif;
+  margin: 0;
+}
+button,
+input,
+select {
+  font: inherit;
+  color: inherit;
+}
+button,
+select,
+.upload,
+input[type="color"] {
+  cursor: pointer;
+}
+button {
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  border: 0;
+  font-weight: 550;
+  padding: 9px 12px;
+  border-radius: 9px;
+  transition: background 0.16s;
+}
+button:hover,
+.upload:hover {
+  background: #f5e9e7;
+}
+button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+svg {
+  width: 18px;
+  height: 18px;
+  stroke-width: 1.75;
+  flex-shrink: 0;
+}
+header,
+.row,
+.head,
+.foot,
+.top,
+.tools,
+.colours,
+.brand,
+.hint,
+.upload,
+.zoom {
+  display: flex;
+  align-items: center;
+}
+header {
+  height: 76px;
+  padding: 0 3vw;
+  border-bottom: 1px solid var(--line);
+  gap: 15px;
+}
+.brand {
+  font: bold 25px Georgia;
+  letter-spacing: -0.85px;
+  gap: 11px;
+  white-space: nowrap;
+}
+.logo {
+  background: var(--berry);
+  color: white;
+  display: grid;
+  place-items: center;
+  border-radius: 13px;
+  width: 39px;
+  height: 39px;
+  transform: rotate(-7deg);
+}
+.logo svg {
+  width: 26px;
+  height: 26px;
+}
+.tag {
+  margin-left: 8px;
+  padding: 4px 20px;
+  border-left: 1px solid var(--line);
+  color: var(--muted);
+}
+#help {
+  margin-left: auto;
+}
+.primary {
+  background: var(--berry);
+  color: white;
+  padding: 13px 19px;
+}
+.primary:hover {
+  background: #80203e;
+}
+main {
+  display: grid;
+  grid-template-columns: clamp(350px, 30vw, 420px) 1fr;
+  height: calc(100dvh - 76px);
+}
+aside {
+  padding: 25px clamp(20px, 2.3vw, 38px);
+  overflow: auto;
+}
+h1 {
+  font: normal 27px Georgia;
+  letter-spacing: -0.75px;
+  margin: 0;
+}
+h2 {
+  font-size: 15px;
+  margin: 0 0 13px;
+}
+.head,
+.row,
+.top,
+.tools,
+.foot {
+  justify-content: space-between;
+}
+#reset {
+  color: var(--muted);
+  font-size: 12px;
+  padding: 6px;
+}
+#reset svg {
+  width: 14px;
+}
+section {
+  border-bottom: 1px solid var(--line);
+  padding: 21px 0;
+}
+section:last-child {
+  border: 0;
+}
+
+.tabs,.views,.zoom,.step,.choices{display:flex;border:1px solid var(--line);background:#fff;border-radius:12px;padding:4px;gap:3px}
+.tabs{margin-top:20px}.tabs button,.choices button{flex:1}.tabs button{padding:12px}.tabs .active,.choices .active{background:#fce7ed;color:#922343;box-shadow:inset 0 0 0 1px #e9a9bb}
+.row small{margin-top:1px}.row+.row{margin-top:12px}.step{padding:2px;align-items:center}.step button,.zoom button{font-size:20px;line-height:1;padding:7px 11px;color:var(--berry)}.step strong{width:30px;text-align:center}
+.choices button{padding:9px 4px}.choices+small,small{display:block;color:var(--muted);margin-top:10px;font-size:13px}
+label{cursor:pointer}input{accent-color:var(--berry)}input[type=checkbox]{width:18px;height:18px}
+#palette{display:flex;gap:18px;flex-wrap:wrap}#palette label{display:flex;align-items:center;gap:7px}
+input[type=color]{width:28px;height:28px;border:0;padding:0;background:transparent}input::-webkit-color-swatch-wrapper{padding:0}input::-webkit-color-swatch{border:1px solid #0002;border-radius:50%}
+article{display:flex;flex-direction:column;min-width:0;min-height:0;background:radial-gradient(ellipse,#fffbf5,#f7e9e5);padding:22px 26px}
+#stage{flex:1;position:relative;min-height:0}canvas{position:absolute;width:100%;height:100%;touch-action:none;cursor:grab}
+.views,.zoom,#home{background:#fffcf8eb;box-shadow:0 3px 10px #5c312609}.views button{font-size:13px}.views .active{background:var(--ink);color:white}
+#home{border:1px solid var(--line);padding:12px}.foot{gap:12px;font-size:13px}.foot strong{font: bold 19px Georgia}#size{margin-top:4px}.hint{gap:7px;color:var(--muted)}
+#status{position:absolute;top:12px;left:50%;transform:translateX(-50%);background:white;border-radius:12px;padding:9px 16px;color:var(--berry);pointer-events:none}#status:empty{display:none}
+#summary{margin-top:18px;background:#faeeeb;padding:15px;border-radius:12px;font-size:13px}
+dialog{border:0;border-radius:18px;padding:26px;max-width:min(480px,90vw);background:#fffcf8;color:var(--ink);line-height:1.6}dialog::backdrop{background:#29162866}
+@media(max-width:1000px){.hint,.tag{display:none}}
+@media(max-width:780px){header{height:60px;gap:6px}.brand{font-size:20px;gap:6px}.logo{width:31px;height:31px}.logo svg{width:22px}header button span{display:none}header button{padding:7px}.primary{padding:10px;font-size:12px;gap:4px}main{display:flex;flex-direction:column-reverse;height:auto}article{height:52dvh;min-height:350px;padding:10px 14px}aside{overflow:visible}h1{font-size:24px}.views button{font-size:12px;padding:7px}#home{padding:9px}.foot strong{font-size:16px}.foot{font-size:12px}.tabs{margin-top:12px}}
+@media(max-width:365px){.brand{font-size:17px}.primary svg{display:none}}
+
+
+#picker{width:min(530px,94vw);max-width:94vw;max-height:94dvh;padding:22px}
+#picker h2{margin:0 auto 0 0}#picker .head button{padding:7px;color:var(--berry)}
+#dismiss{font-size:22px;line-height:1}
+.displayrow,#saucerRow{display:flex;align-items:center;gap:9px;margin:13px 0}.displayrow{background:#fcf0eb;padding:9px;border-radius:12px}
+#picker [hidden]{display:none!important}
+#cakegrid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:8px 0}
+#cakegrid label{border:1px solid var(--line);border-radius:13px;position:relative;text-align:center;padding:8px 2px;font-weight:600;font-size:13px;line-height:1.2}
+#cakegrid label:has(:checked){background:#ffedf1;border-color:#d87494}
+#cakegrid input{position:absolute;left:4px;top:4px}
+#cakegrid img{display:block;width:100%;height:84px;object-fit:contain;margin:0 auto 6px}
+#contents{font-size:13px;color:var(--muted)}#getzip{width:100%}
+@media(max-width:520px){#picker{padding:14px}#picker h2,#picker .head button{font-size:13px}#picker #dismiss{font-size:21px}#cakegrid img{height:68px}#cakegrid label{font-size:12px}#cakegrid input{width:15px;height:15px}}

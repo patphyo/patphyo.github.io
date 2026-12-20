@@ -1,0 +1,19 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cupcake Factory | 3D clicker displays</title><style>/*STYLE*/</style></head>
+<body><header><div class="brand"><span class="logo"><i data-lucide="dessert"></i></span>Cupcake Factory</div><span class="tag">3D clicker designer</span><button id="help" aria-label="Print guide"><i data-lucide="book-open"></i><span>Print guide</span></button><button class="primary" id="download" disabled><i data-lucide="download"></i>Download <span>STLs</span></button></header>
+<main><aside><div class="head"><h1>Design your display</h1><button id="reset"><i data-lucide="rotate-ccw"></i>Reset</button></div>
+<div class="tabs"><button id="stand"><i data-lucide="layers"></i>Stand</button><button id="box"><i data-lucide="package"></i>Box</button></div>
+<div id="config"></div>
+<section><h2>Preview colours</h2><div id="palette"></div><small>STL files contain geometry only.</small></section>
+<div id="summary"></div></aside>
+<article><div class="tools"><div class="views"><button id="full">Assembled</button><button id="bare">Empty</button><button id="split">Exploded</button></div><button id="home" aria-label="Reset view" title="Reset view"><i data-lucide="scan"></i></button></div>
+<div id="stage"><canvas id="model" aria-label="Interactive 3D preview"></canvas><div id="status" role="status">Preparing preview…</div></div>
+<div class="foot"><div><strong id="total"></strong><div id="size"></div></div><div class="hint"><i data-lucide="move-3d"></i>Drag to rotate · Scroll to zoom</div><div class="zoom"><button id="minus" aria-label="Zoom out">−</button><button id="plus" aria-label="Zoom in">+</button></div></div></article></main>
+<dialog><div class="head"><h1>Print guide</h1><button id="close" aria-label="Close">✕</button></div><div id="guide"></div></dialog>
+<dialog id="picker" aria-labelledby="picktitle"><div class="head"><h1 id="picktitle">Download STLs</h1><button id="dismiss" aria-label="Close downloads">×</button></div>
+<label class="displayrow"><input type="checkbox" id="withDisplay" checked><b id="displayname"></b></label>
+<div class="head"><h2>Cupcake designs</h2><button id="allcakes">Select all</button><button id="none">Clear</button></div>
+<div id="cakegrid"></div>
+<label id="saucerRow"><input type="checkbox" id="saucers"> Include low-rim saucer</label>
+<p id="contents" aria-live="polite"></p>
+<button class="primary" id="getzip">Download ZIP</button></dialog>
+<script>/*CODE*/</script></body></html>

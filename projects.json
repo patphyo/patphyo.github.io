@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Chocolate Factory",
+    "path": "Chocolate-Factory",
+    "description": "Mix and match chocolate shapes, toppings and custom boxes.",
+    "tone": "cocoa",
+    "model": 1,
+    "listing": "https://makerworld.com/en/models/3829481-chocolate-box-fidget-clickers-customizable#profileId-4421180"
+  },
+  {
+    "title": "Donut Factory",
+    "path": "Donut-Factory",
+    "description": "Choose a ring or filled donut, add a glaze and design a box.",
+    "tone": "pink",
+    "model": 2,
+    "listing": "https://makerworld.com/en/models/3854217-donut-factory-customizable-donut-fidget-clickers#profileId-4456799"
+  },
+  {
+    "title": "Cupcake Factory",
+    "path": "Cupcake-Factory",
+    "description": "Build a tiered stand or a window box for your cupcake clickers.",
+    "tone": "mint",
+    "model": 3,
+    "listing": null
+  }
+]
