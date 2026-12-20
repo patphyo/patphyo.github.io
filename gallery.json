@@ -15,6 +15,11 @@
     "type": "Sushi"
   },
   {
+    "name": "Two-tier cupcake stand",
+    "file": "prints/cupcake-stand.webp",
+    "type": "Cupcake"
+  },
+  {
     "name": "Four chocolates",
     "file": "prints/four-chocolates.webp",
     "type": "Chocolate"
@@ -30,6 +35,11 @@
     "type": "Sushi"
   },
   {
+    "name": "Open cupcake box",
+    "file": "prints/cupcake-box.webp",
+    "type": "Cupcake"
+  },
+  {
     "name": "Round chocolates",
     "file": "prints/round-chocolates.webp",
     "type": "Chocolate"
@@ -38,5 +48,10 @@
     "name": "Chocolate duo",
     "file": "prints/chocolate-duo.webp",
     "type": "Chocolate"
+  },
+  {
+    "name": "Cupcakes with the window lid",
+    "file": "prints/cupcake-window.webp",
+    "type": "Cupcake"
   }
 ]
